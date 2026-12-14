@@ -10,8 +10,6 @@ import com.unity3d.player.UnityPlayer;
 
 // This class is a JNI used as a bridge to communicate with Unity.
 public class IrisPlugin {
-    // Hard Code API_KEY
-    // private static final String API_KEY = "REMOVED_API_KEY";
 
     private static final String TAG = "IrisPluginDebug";
     private static final String UNITY_CALLBACK_OBJECT = "AndroidPluginManager";
@@ -22,7 +20,8 @@ public class IrisPlugin {
     private static IrisPlugin instance;
     private static AiInteration aiInteraction;
 
-    // Initialize the plugin with Unity activity and API key
+    // Initialize the plugin with Unity activity and API key.
+    // The key is supplied by the caller at runtime; never hard-code it here (see .env.example).
     public static void initialize(Activity activity, boolean isMuted, String API_KEY) {
         unityActivity = activity;
         if (instance == null) {

@@ -13,6 +13,12 @@ Unlike traditional AI interactions that require manual input or app switching, L
 
 -----
 
+## API Key
+
+No key is stored in this repository. The plugin receives the Gemini API key from the Unity side through `IrisPlugin.initialize(...)`. For local development, copy `.env.example` to `.env` (git-ignored) and keep your key there.
+
+-----
+
 ## Key Features
 
   * **Spatial UI**: A dynamic, non-obtrusive user interface that lives in 3D space and updates based on the user's field of view.
